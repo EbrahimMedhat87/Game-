@@ -34,5 +34,5 @@ void * create_page_table(uint32 *ptr_directory, const uint32 virtual_address)
 
 	//cprintf("KERNEL: NEW TABLE for va %x \n", virtual_address);
 
-	return ptr_page_table;
+	return ptr_page_table +1;
 }
